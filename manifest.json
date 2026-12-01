@@ -1,0 +1,23 @@
+{
+  "name": "Nostalgia FM",
+  "short_name": "NostalgiaFM",
+  "description": "Radio Klasik Jawa Tengah",
+  "start_url": "index.php",
+  "display": "standalone",
+  "background_color": "#110e0c",
+  "theme_color": "#2c1606",
+  "icons": [
+    {
+      "src": "radio_192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "radio_512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
